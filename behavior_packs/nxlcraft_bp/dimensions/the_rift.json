@@ -6,7 +6,7 @@
     },
     "components": {
       "minecraft:generation": {
-        "generator_type": "void"
+        "generator_type": "overworld"
       },
       "minecraft:dimension_height": {
         "min_y": -64,
