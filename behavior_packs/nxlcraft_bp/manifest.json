@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "NXCraft Behavior Pack",
+    "description": "Gameplay content for NXCraft.",
+    "uuid": "0cbfb548-2b7d-4d7f-9a3c-2b4c63f55f3a",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 20, 80]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "description": "NXCraft behavior data",
+      "uuid": "7bcb8e44-1c49-4e18-b04f-17a1d5d71a82",
+      "version": [0, 1, 0]
+    }
+  ]
+}
