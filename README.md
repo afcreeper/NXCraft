@@ -1,22 +1,41 @@
 # NXCraft
 
-A Minecraft Bedrock Edition add-on project.
+NXCraft is a Minecraft Bedrock Edition add-on built around new gameplay content and **The Rift**, a custom dimension with a vanilla-inspired visual style.
 
-> **Project status:** Initial scaffold. Gameplay features, custom content, and supported Minecraft versions are not yet defined.
+## Project structure
 
-## Repository layout
-
-- `behavior_packs/nxlcraft_bp/` — gameplay logic and data (entities, items, blocks, recipes, loot tables, functions, and scripts).
+- `behavior_packs/nxlcraft_bp/` — gameplay data, custom dimensions, blocks, entities, items, recipes, and scripts.
 - `resource_packs/nxlcraft_rp/` — textures, models, animations, sounds, and language files.
-- `docs/` — project notes and development roadmap.
+- `docs/` — design notes, roadmap, and development guidance.
+- `tools/` — small development and validation utilities.
 
-## Getting started
+## The Rift
 
-1. Open the behavior and resource pack folders in your preferred editor.
-2. Keep the UUID in the behavior pack manifest unchanged when making updates.
-3. When the resource pack is linked to the behavior pack, set its dependency UUID to the behavior pack header UUID.
-4. Test changes in a separate Minecraft Bedrock development world before release.
+- **Identifier:** `nxcraft:the_rift`
+- **Current terrain baseline:** the Bedrock overworld generator with the vanilla plains biome.
+- **Planned direction:** rolling hills, plains, mountains, valleys, cliffs, lakes, rivers, forests, caves, and underground resources.
+- **Planned biomes:** Rift Plains, Rift Forest, Rift Highlands, and Rift Barrens.
 
-## Current scope
+The current generator is an early playable baseline, not the final custom terrain or biome system. See [The Rift design notes](docs/THE_RIFT.md).
 
-This repository currently contains a clean starter structure only. No gameplay features or Minecraft version compatibility are promised yet.
+## Development
+
+1. Open the repository in your editor.
+2. Import both pack folders into a Bedrock development environment.
+3. Activate the NXCraft Behavior Pack and Resource Pack in a **test world**.
+4. Check the Minecraft content log if a pack or dimension fails to load.
+5. Run the repository validator before committing:
+
+   ```bash
+   python tools/validate_packs.py
+   ```
+
+The GitHub Actions workflow runs the same validation when changes are pushed or a pull request is opened.
+
+## Compatibility
+
+The Behavior Pack currently declares Minecraft Bedrock **1.26.50** as its minimum engine version. Check the manifests before changing the supported version.
+
+## Safety while testing
+
+The Rift is under development. Test dimension travel and world-generation changes in a new world or a disposable copy, not in a valuable Survival world.
