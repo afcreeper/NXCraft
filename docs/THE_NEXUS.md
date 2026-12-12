@@ -1,9 +1,9 @@
-# The Nexus
+# The Rift
 
-NXCraft's first custom dimension is **The Nexus**.
+NXCraft's first custom dimension is **The Rift**.
 
-- Identifier: `nxcraft:the_nexus`
-- Definition: `behavior_packs/nxlcraft_bp/dimensions/the_nexus.json`
+- Identifier: `nxcraft:the_rift`
+- Definition: `behavior_packs/nxlcraft_bp/dimensions/the_rift.json`
 - Required Bedrock version: **1.26.50 or later**
 - Generator: `void`
 - Vertical range: Y = -64 through 319
@@ -11,7 +11,7 @@ NXCraft's first custom dimension is **The Nexus**.
 
 ## Important
 
-The current dimension is an empty void space. The biome setting does not generate terrain, vegetation, or structures. A safe platform, environment, portal/travel system, and any custom terrain still need to be implemented.
+The current dimension is an empty void space. The biome setting does not generate terrain, vegetation, or structures. A safe platform, environment, portal/travel system, and custom terrain generation still need to be implemented.
 
 The JSON definition makes the dimension available to an activated Behavior Pack. It does not automatically add a portal or move players there.
 
