@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "NXCraft Resource Pack",
+    "description": "Resources for NXCraft.",
+    "uuid": "b50f50a8-84f4-4c6c-b7ce-8a7b3c1dff20",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 20, 80]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "description": "NXCraft resource assets",
+      "uuid": "4b71c3c6-6c90-4c51-8d91-38e0b3c44c1d",
+      "version": [0, 1, 0]
+    }
+  ]
+}
